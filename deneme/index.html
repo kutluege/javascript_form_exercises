@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1 id="h1">Kitap Kataloğum</h1>
+    
+    <div id="library-container">
+
+    </div>
+    <button id="add-new-book-btn">Yeni Kitap Ekle</button>
+
+    <dialog id="new-book-dialog">
+    <form id="new-book-form">
+        <label for="title">Başlık:</label>
+        <input type="text" id="title" name="title" required>
+        
+        <label for="author">Yazar:</label>
+        <input type="text" id="author" name="author" required>
+        
+        <label for="pages">Sayfa Sayısı:</label>
+        <input type="number" id="pages" name="pages" required>
+        
+        <label for="read">Okudum</label>
+        <input type="checkbox" id="read" name="read">
+        
+        <button type="submit">Kitabı Ekle</button>
+    </form>
+    </dialog>
+    <script src="script.js"></script>
+
+</body>
+</html>
